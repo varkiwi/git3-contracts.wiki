@@ -28,6 +28,9 @@ This function is used to create a new repository. By providing a name, a new  Gi
 ```Solidity
 removeRepository(string memory _repoName, uint256 _userIndex, uint256 _repoIndex) public
 ```
+Used to remove a repository from the internal 'database'. It takes the owner of the repository, the repository name, the userIndex (describes at what position the owner's address is written in the reposUserList array), and the repoIndex (describes at what position the repositories name is written in the usersRepoList array). It removes the values from the arrays and reorganizes them.
+
+This function should be called only by GitRepository contracts.
 
 ```Solidity
 collectTips() public onlyOwner()
